@@ -1,0 +1,6 @@
+# Roles de Usuario
+En la aplicación que hemos desarrollado, podemos distinguir, al menos de momento, dos roles de usuario claros:  
+
+• **Rol de médico**: A priori establecimos un rol de médico y de enfermero el cual estaba pensado de cara a que en el futuro se distinguirían claramente como dos roles diferentes. Sin embargo, en el estado actual de la aplicación, ambos empleados tienen las mismas funciones y, por tanto, se consideran pertenecientes al mismo rol. El médico será capaz de acceder a sus propias citas, consultarlas y modificarlas. Además, contemplando el caso en el que un médico de guardia atienda una cita, por ejemplo, podrá acceder a los datos de dicha cita (Todo esto quedará registrado en el log por seguridad).  
+
+• **Rol de administrador/recepcionista**: Este rol será el encargado de la parte de recepción y de administración de los empleados y pacientes del centro. En un futuro se plantearía dividir este rol separando así las funciones de un administrador de las de un recepcionista. Actualmente este rol se encarga de gestionar a los pacientes y empleados y de asignarles las citas a estos.
